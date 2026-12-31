@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T07:31:12+08:00",
+  "generated_at": "2027-01-01T04:26:04+08:00",
   "source": "Open-Meteo Forecast API (https://open-meteo.com/)",
   "target_dates": [
-    "2027-01-01",
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04"
   ],
   "cities": [
     {
@@ -14,31 +14,16 @@
         "latitude": 30.5928,
         "longitude": 114.3055
       },
-      "fetched_at": "2026-12-30T23:31:12+00:00",
+      "fetched_at": "2026-12-31T20:26:04+00:00",
       "daily": [
-        {
-          "date": "2027-01-01",
-          "weather_code": 3,
-          "condition": "阴",
-          "temperature_max_c": 5.4,
-          "temperature_min_c": -1.0,
-          "precipitation_probability_max_percent": 0,
-          "wind_speed_max_kmh": 15.8,
-          "advice": {
-            "穿衣": "厚外套或保暖层",
-            "带伞": "通常无需，按需备伞",
-            "通勤": "适合常规通勤",
-            "户外": "适合安排户外活动"
-          }
-        },
         {
           "date": "2027-01-02",
           "weather_code": 3,
           "condition": "阴",
-          "temperature_max_c": 9.4,
-          "temperature_min_c": 0.9,
+          "temperature_max_c": 9.6,
+          "temperature_min_c": 0.7,
           "precipitation_probability_max_percent": 0,
-          "wind_speed_max_kmh": 6.7,
+          "wind_speed_max_kmh": 6.0,
           "advice": {
             "穿衣": "厚外套或保暖层",
             "带伞": "通常无需，按需备伞",
@@ -50,10 +35,25 @@
           "date": "2027-01-03",
           "weather_code": 3,
           "condition": "阴",
-          "temperature_max_c": 10.7,
-          "temperature_min_c": 0.8,
+          "temperature_max_c": 10.5,
+          "temperature_min_c": 1.6,
           "precipitation_probability_max_percent": 0,
-          "wind_speed_max_kmh": 6.0,
+          "wind_speed_max_kmh": 8.0,
+          "advice": {
+            "穿衣": "外套",
+            "带伞": "通常无需，按需备伞",
+            "通勤": "适合常规通勤",
+            "户外": "适合安排户外活动"
+          }
+        },
+        {
+          "date": "2027-01-04",
+          "weather_code": 3,
+          "condition": "阴",
+          "temperature_max_c": 12.9,
+          "temperature_min_c": 2.9,
+          "precipitation_probability_max_percent": 2,
+          "wind_speed_max_kmh": 13.4,
           "advice": {
             "穿衣": "外套",
             "带伞": "通常无需，按需备伞",
@@ -70,31 +70,16 @@
         "latitude": 35.6762,
         "longitude": 139.6503
       },
-      "fetched_at": "2026-12-30T23:31:13+00:00",
+      "fetched_at": "2026-12-31T20:26:04+00:00",
       "daily": [
-        {
-          "date": "2027-01-01",
-          "weather_code": 61,
-          "condition": "小雨",
-          "temperature_max_c": 13.7,
-          "temperature_min_c": 1.1,
-          "precipitation_probability_max_percent": 55,
-          "wind_speed_max_kmh": 13.7,
-          "advice": {
-            "穿衣": "外套",
-            "带伞": "建议携带",
-            "通勤": "雨天预留通勤时间，注意路滑",
-            "户外": "户外活动注意避雨"
-          }
-        },
         {
           "date": "2027-01-02",
           "weather_code": 0,
           "condition": "晴",
-          "temperature_max_c": 9.3,
-          "temperature_min_c": 0.3,
+          "temperature_max_c": 8.9,
+          "temperature_min_c": -0.4,
           "precipitation_probability_max_percent": 0,
-          "wind_speed_max_kmh": 9.4,
+          "wind_speed_max_kmh": 10.9,
           "advice": {
             "穿衣": "厚外套或保暖层",
             "带伞": "通常无需，按需备伞",
@@ -104,12 +89,27 @@
         },
         {
           "date": "2027-01-03",
+          "weather_code": 0,
+          "condition": "晴",
+          "temperature_max_c": 8.1,
+          "temperature_min_c": 0.4,
+          "precipitation_probability_max_percent": 0,
+          "wind_speed_max_kmh": 6.4,
+          "advice": {
+            "穿衣": "厚外套或保暖层",
+            "带伞": "通常无需，按需备伞",
+            "通勤": "适合常规通勤",
+            "户外": "适合安排户外活动"
+          }
+        },
+        {
+          "date": "2027-01-04",
           "weather_code": 1,
           "condition": "大致晴朗",
-          "temperature_max_c": 6.9,
-          "temperature_min_c": -2.4,
+          "temperature_max_c": 7.7,
+          "temperature_min_c": -1.3,
           "precipitation_probability_max_percent": 0,
-          "wind_speed_max_kmh": 8.0,
+          "wind_speed_max_kmh": 6.7,
           "advice": {
             "穿衣": "厚外套或保暖层",
             "带伞": "通常无需，按需备伞",
@@ -126,31 +126,16 @@
         "latitude": 51.5072,
         "longitude": -0.1276
       },
-      "fetched_at": "2026-12-30T23:31:13+00:00",
+      "fetched_at": "2026-12-31T20:26:04+00:00",
       "daily": [
-        {
-          "date": "2027-01-01",
-          "weather_code": 71,
-          "condition": "小雪",
-          "temperature_max_c": 5.1,
-          "temperature_min_c": 1.8,
-          "precipitation_probability_max_percent": 96,
-          "wind_speed_max_kmh": 30.2,
-          "advice": {
-            "穿衣": "厚外套或保暖层",
-            "带伞": "建议携带",
-            "通勤": "雨天预留通勤时间，注意路滑",
-            "户外": "户外活动注意避雨"
-          }
-        },
         {
           "date": "2027-01-02",
           "weather_code": 3,
           "condition": "阴",
-          "temperature_max_c": 4.3,
-          "temperature_min_c": 1.2,
+          "temperature_max_c": 4.4,
+          "temperature_min_c": 1.1,
           "precipitation_probability_max_percent": 2,
-          "wind_speed_max_kmh": 15.5,
+          "wind_speed_max_kmh": 13.7,
           "advice": {
             "穿衣": "厚外套或保暖层",
             "带伞": "通常无需，按需备伞",
@@ -160,17 +145,32 @@
         },
         {
           "date": "2027-01-03",
-          "weather_code": 51,
+          "weather_code": 53,
           "condition": "毛毛雨",
-          "temperature_max_c": 4.8,
-          "temperature_min_c": -0.1,
-          "precipitation_probability_max_percent": 10,
-          "wind_speed_max_kmh": 11.5,
+          "temperature_max_c": 3.8,
+          "temperature_min_c": 1.4,
+          "precipitation_probability_max_percent": 19,
+          "wind_speed_max_kmh": 14.8,
           "advice": {
             "穿衣": "厚外套或保暖层",
             "带伞": "建议携带",
             "通勤": "雨天预留通勤时间，注意路滑",
             "户外": "户外活动注意避雨"
+          }
+        },
+        {
+          "date": "2027-01-04",
+          "weather_code": 3,
+          "condition": "阴",
+          "temperature_max_c": 4.6,
+          "temperature_min_c": 1.4,
+          "precipitation_probability_max_percent": 26,
+          "wind_speed_max_kmh": 11.9,
+          "advice": {
+            "穿衣": "厚外套或保暖层",
+            "带伞": "通常无需，按需备伞",
+            "通勤": "适合常规通勤",
+            "户外": "适合安排户外活动"
           }
         }
       ]
